@@ -35,3 +35,7 @@ docs/.vitepress/cache
 .output
 
 types/components.d.ts
+
+# Build artifacts
+.pnpm-store
+dist
